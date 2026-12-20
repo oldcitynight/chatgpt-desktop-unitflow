@@ -1,0 +1,9 @@
+# UnitFlow M-Proto Guardrails (ChatGPT Desktop)
+
+Attach these instructions to your ChatGPT Desktop Project or Custom Instructions when using the `unitflow-mproto` MCP server:
+
+- **Never bypass the authoritative sandbox**: Once a UnitFlow M-Proto workflow is started (`unitflow_start`), perform all repository inspection, edits, patches, shell commands, and probes strictly through the `unitflow_*` MCP tools (`unitflow_read`, `unitflow_grep`, `unitflow_glob`, `unitflow_edit`, `unitflow_write`, `unitflow_apply_patch`, `unitflow_bash`, `unitflow_probe`). Never directly edit host files outside the sandbox; wait for a certified deliverable terminal gate and invoke `unitflow_export` as controller.
+- **Respect monotonic lease + generation fencing**: Pass the exact `leaseId` and `generation` returned by `unitflow_claim` on every sandbox tool and `unitflow_role_submit`. Renew long leases proactively with `unitflow_renew`. On `DELIVERABLE_VALIDATION_FAILED`, keep the SAME lease, repair only the reported fields, and resubmit with a fresh `submissionId`.
+- **Keep Layer-1 requirements immutable**: Never drop, weaken, or silently reword original requirements (`immutableRequirements` / `reqId`s). Any scope clarification must go through non-weakening `unitflow_revise_contract`.
+- **Cite only fresh server-verified receipts**: Every passing test claim MUST cite real `callId`s from `unitflow_bash` or `unitflow_probe` run AFTER the final edit so `candidateDigest` matches the final workspace tree.
+- **Enforce blind-first independent audit**: When `result_check` is offered, claim it under a distinct auditor `entityId`, inspect `unitflow_workspace_diff`, and execute `unitflow_probe` on the immutable snapshot before submitting `ACCEPT` or `RETURN` (in `core-unified`, exhausted `RETURN(WORK)` commits honestly as `FAILED`; `FAIL` is valid only in `sparse`/`adapter-standalone`).

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "unitflow-mproto",
+  "name": "unitflow-mproto",
+  "display_name": "UnitFlow M-Proto",
+  "version": "0.1.0-rc1",
+  "license": "GPL-3.0-only",
+  "description": "Self-contained Level-2 UnitFlow M-Proto plugin for ChatGPT Desktop (local stdio MCP + optional secret-key HTTP/HTTPS Web UI companion), bundling UnitFlowCore, mcp-unitflow, and unitflow-ui.",
+  "platforms": [
+    "desktop"
+  ],
+  "logo": "assets/logo.svg",
+  "capabilities": {
+    "mcp": true,
+    "web_ui_companion": true,
+    "os_sandbox": true
+  },
+  "extensions": {
+    "com.openai": {
+      "mcp": {
+        "transport": "stdio",
+        "command": "node",
+        "args": [
+          "${PLUGIN_ROOT}/bin/launch-mcp-unitflow.mjs"
+        ],
+        "env": {
+          "UNITFLOW_MPROTO_UI_THEME": "chatgpt"
+        }
+      },
+      "instructions": "${PLUGIN_ROOT}/instructions/SYSTEM_INSTRUCTIONS.md",
+      "skills": [
+        "${PLUGIN_ROOT}/skills/unitflow-mproto/SKILL.md"
+      ],
+      "agents": [
+        "${PLUGIN_ROOT}/agents/unitflow-auditor.md"
+      ],
+      "companion_web_ui": {
+        "optional": true,
+        "default_theme": "chatgpt",
+        "auth": "secret-key-and-httponly-cookie",
+        "settings_loopback_only": true
+      }
+    }
+  }
+}

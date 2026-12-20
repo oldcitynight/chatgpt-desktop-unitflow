@@ -1,0 +1,389 @@
+[
+  {
+    "slot": 0,
+    "packageVersion": "0.1.0-rc20",
+    "lineId": "chatgpt-desktop-26.12",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.1200..26.1299",
+    "minCalver": 261200,
+    "maxCalver": 261299,
+    "minimum": "26.1200.0",
+    "verified": "26.1215.41732",
+    "era": "unified-code-mode-multiworker",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2026-07-28",
+      "2025-11-25",
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-11-25",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": true,
+      "multiWorkerConcurrentStdio": true,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": true,
+      "webMcp": true,
+      "mcpEventsWebhooks": true,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Unified ChatGPT/Codex Desktop 26.12xx (verified live on Linux 26.1215.41732): code_mode_host V8 exec, concurrent multi-worker stdio ephemeral-port fallback, API-key custom provider mode."
+  },
+  {
+    "slot": 1,
+    "packageVersion": "0.1.0-rc21",
+    "lineId": "chatgpt-desktop-26.11",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.1100..26.1199",
+    "minCalver": 261100,
+    "maxCalver": 261199,
+    "minimum": "26.1100.0",
+    "verified": "26.1130.0",
+    "era": "unified-remote-control",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2025-11-25",
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-11-25",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": true,
+      "multiWorkerConcurrentStdio": true,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": true,
+      "webMcp": true,
+      "mcpEventsWebhooks": true,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Unified ChatGPT Desktop Nov 2026 (26.11xx): remote control (/rc), persistent terminal workspaces, concurrent stdio MCP + config.toml + mcp.json."
+  },
+  {
+    "slot": 2,
+    "packageVersion": "0.1.0-rc22",
+    "lineId": "chatgpt-desktop-26.10",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.1000..26.1099",
+    "minCalver": 261000,
+    "maxCalver": 261099,
+    "minimum": "26.1000.0",
+    "verified": "26.1031.0",
+    "era": "unified-mcp-events",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": false,
+      "multiWorkerConcurrentStdio": true,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": true,
+      "webMcp": true,
+      "mcpEventsWebhooks": true,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Unified ChatGPT Desktop Oct 2026 (26.10xx): Locked Chats, MCP Events webhook delivery, WebMCP confirmation rules, Streamable HTTP + stdio MCP."
+  },
+  {
+    "slot": 3,
+    "packageVersion": "0.1.0-rc23",
+    "lineId": "chatgpt-desktop-26.09",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.900..26.999",
+    "minCalver": 260900,
+    "maxCalver": 260999,
+    "minimum": "26.900.0",
+    "verified": "26.930.0",
+    "era": "unified-projects-redesign",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": false,
+      "multiWorkerConcurrentStdio": true,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": true,
+      "webMcp": true,
+      "mcpEventsWebhooks": false,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Unified ChatGPT Desktop Sep 2026 (26.9xx): redesigned Projects sidebar, multi-step coding agent + stdio MCP + optional companion Web UI."
+  },
+  {
+    "slot": 4,
+    "packageVersion": "0.1.0-rc24",
+    "lineId": "chatgpt-desktop-26.08",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.800..26.899",
+    "minCalver": 260800,
+    "maxCalver": 260899,
+    "minimum": "26.800.0",
+    "verified": "26.814.0",
+    "era": "linux-public-preview",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": false,
+      "multiWorkerConcurrentStdio": true,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": true,
+      "webMcp": true,
+      "mcpEventsWebhooks": false,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "linux",
+      "darwin",
+      "win32"
+    ],
+    "notes": "Unified ChatGPT Desktop Aug 2026 (26.8xx): Linux Public Preview rollout (Aug 14 2026) + WebMCP initial integration."
+  },
+  {
+    "slot": 5,
+    "packageVersion": "0.1.0-rc25",
+    "lineId": "chatgpt-desktop-26.07",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.700..26.799",
+    "minCalver": 260700,
+    "maxCalver": 260799,
+    "minimum": "26.700.0",
+    "verified": "26.707.91948",
+    "era": "unified-merger-ga",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": false,
+      "multiWorkerConcurrentStdio": true,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": false,
+      "webMcp": false,
+      "mcpEventsWebhooks": false,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "darwin",
+      "win32"
+    ],
+    "notes": "Unified ChatGPT + Codex Desktop Merger Jul 2026 (verified build 26.707.91948): macOS/Windows unified Work + Codex workspace, Agent Plugins 1.0."
+  },
+  {
+    "slot": 6,
+    "packageVersion": "0.1.0-rc26",
+    "lineId": "chatgpt-desktop-26.05-06",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.500..26.699",
+    "minCalver": 260500,
+    "maxCalver": 260699,
+    "minimum": "26.500.0",
+    "verified": "26.620.0",
+    "era": "pre-merger-codex-app",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-06-18",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": false,
+      "multiWorkerConcurrentStdio": false,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": false,
+      "webMcp": false,
+      "mcpEventsWebhooks": false,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "darwin",
+      "win32"
+    ],
+    "notes": "Pre-merger Spring 2026 Codex/ChatGPT Desktop (26.5xx-26.6xx): macOS/Windows Agent Plugins 1.0 + Streamable HTTP 2025-06-18 + stdio mcp.json."
+  },
+  {
+    "slot": 7,
+    "packageVersion": "0.1.0-rc27",
+    "lineId": "chatgpt-desktop-26.03-04",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.300..26.499",
+    "minCalver": 260300,
+    "maxCalver": 260499,
+    "minimum": "26.300.0",
+    "verified": "26.304.0",
+    "era": "standalone-codex-windows-ga",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-03-26",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": false,
+      "multiWorkerConcurrentStdio": false,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": false,
+      "webMcp": false,
+      "mcpEventsWebhooks": false,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "darwin",
+      "win32"
+    ],
+    "notes": "Standalone Codex Desktop App Windows GA (Mar 4 2026) + macOS (26.3xx-26.4xx): ~/.codex/config.toml [mcp_servers.*] + mcp.json."
+  },
+  {
+    "slot": 8,
+    "packageVersion": "0.1.0-rc28",
+    "lineId": "chatgpt-desktop-26.01-02",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "26.100..26.299",
+    "minCalver": 260100,
+    "maxCalver": 260299,
+    "minimum": "26.100.0",
+    "verified": "26.202.0",
+    "era": "standalone-codex-macos-launch",
+    "primaryTransport": "stdio",
+    "mcpProtocolVersions": [
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2025-03-26",
+    "legacyTextOnly": false,
+    "features": {
+      "codeModeHostExec": false,
+      "multiWorkerConcurrentStdio": false,
+      "apiKeyCustomProviderMode": true,
+      "linuxNativeDeb": false,
+      "webMcp": false,
+      "mcpEventsWebhooks": false,
+      "codexConfigToml": true,
+      "localStdioMcp": true,
+      "remoteStreamableHttpMcp": false,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "darwin"
+    ],
+    "notes": "Standalone Codex Desktop App initial macOS launch (Feb 2 2026, 26.1xx-26.2xx): minimal config.toml stdio MCP + SYSTEM_INSTRUCTIONS.md."
+  },
+  {
+    "slot": 9,
+    "packageVersion": "0.1.0-rc29",
+    "lineId": "chatgpt-desktop-classic-remote",
+    "client": "chatgpt-desktop",
+    "versionScheme": "calver-26",
+    "range": "classic || <26.100",
+    "minCalver": 0,
+    "maxCalver": 260099,
+    "minimum": "25.0.0",
+    "verified": "classic",
+    "era": "chatgpt-classic-remote-mcp",
+    "primaryTransport": "streamable-http",
+    "mcpProtocolVersions": [
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    "defaultMcpProtocol": "2024-11-05",
+    "legacyTextOnly": true,
+    "features": {
+      "codeModeHostExec": false,
+      "multiWorkerConcurrentStdio": false,
+      "apiKeyCustomProviderMode": false,
+      "linuxNativeDeb": false,
+      "webMcp": false,
+      "mcpEventsWebhooks": false,
+      "codexConfigToml": false,
+      "localStdioMcp": false,
+      "remoteStreamableHttpMcp": true,
+      "optionalCompanionWebUi": true
+    },
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "notes": "ChatGPT Classic / pre-Codex-app builds (<26.100): remote-MCP-only Streamable HTTP connector (remote-http-strict + TLS + Bearer token) + legacy 2024-11-05 fallback."
+  }
+]

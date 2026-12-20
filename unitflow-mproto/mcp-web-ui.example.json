@@ -1,0 +1,23 @@
+{
+  "stdioWithOptionalWebUi": {
+    "command": "node",
+    "args": [
+      "<ABS_PLUGIN_DIR>/bin/launch-mcp-unitflow.mjs",
+      "--web-ui",
+      "--port",
+      "8787"
+    ],
+    "env": {
+      "UNITFLOW_MPROTO_UI_THEME": "chatgpt"
+    },
+    "notes": "Set UNITFLOW_MPROTO_UI_SECRET in your local environment (or read the ephemeral secret printed to stderr). Settings are strictly restricted to direct 127.0.0.1 loopback."
+  },
+  "remoteStreamableHttpMcp": {
+    "transport": "streamable-http",
+    "url": "https://<your-host>:8787/mcp",
+    "headers": {
+      "Authorization": "Bearer <CAPABILITY_TOKEN>"
+    },
+    "notes": "For ChatGPT Desktop builds that connect exclusively to remote Streamable HTTP MCP servers, run mcp-unitflow in remote-http-strict mode behind TLS or a trusted reverse proxy."
+  }
+}
